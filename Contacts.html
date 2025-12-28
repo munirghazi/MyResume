@@ -2,14 +2,47 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Contact Me</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Munir Farajallah — Contact</title>
+    <meta name="description" content="Contact details for Munir Farajallah." />
+    <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-    <h1>My Contact Details</h1>
-    <p>Jeddah, Saudi Arabia</p>
-    <p>Mobile Phone: +966</p>
-    <p>Email: mu******lah@gmail.com</p>
-    <hr>
+    <div class="container">
+        <header class="hero">
+            <div class="hero__text">
+                <h1 class="title">Contact</h1>
+                <p class="subtitle">Munir Farajallah</p>
+                <ul class="meta" aria-label="Navigation">
+                    <li><a href="./index.html">Resume</a></li>
+                </ul>
+            </div>
+        </header>
 
+        <main class="content">
+            <section class="section" aria-labelledby="contact-details">
+                <h2 id="contact-details">Contact details</h2>
+                <ul>
+                    <li><strong>Location:</strong> Jeddah, Saudi Arabia</li>
+                    <li>
+                        <strong>Mobile:</strong>
+                        <!-- Keep placeholder until you choose to publish the full number -->
+                        <span class="muted">+966 …</span>
+                    </li>
+                    <li>
+                        <strong>Email:</strong>
+                        <a href="mailto:mu******lah@gmail.com">mu******lah@gmail.com</a>
+                    </li>
+                </ul>
+                <p class="muted" style="margin-top: 12px;">
+                    Tip: you can replace the placeholders with your full phone number and preferred email at any time.
+                </p>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <small>© Munir Farajallah. All rights reserved.</small>
+        </footer>
+    </div>
 </body>
 </html>
