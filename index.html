@@ -2,124 +2,133 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Resume</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Munir Farajallah — Resume</title>
+    <meta name="description" content="Resume of Munir Farajallah — IT Manager / IT Leadership, ERP (Oracle Fusion, SAP), and large-scale delivery." />
+    <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-    <h1>Munir Farajallah</h1>
-    <img src="./assets/images/Munir.png" alt="Munir Farajallah profile photo" height="200"/>
-    <h2>Summary</h2>
-    <p>Seasoned IT professional with over 30 years of experience in IT management. Proven expertise in strategic leadership, project management, and the implementation of cutting-edge IT solutions. Adept at driving business efficiency, fostering innovation, and managing large-scale IT projects. Fluent in English and Arabic, with a deep understanding of the IT needs of diverse industries.</p>
-    <hr />
-    <h2>Education</h2>
-    <ul>
-        <li>
-            Bachelor of Computer Science - University of King AbdulAziz - Jeddah, Saudi Arabia (1989-1993)
-        </li>
-    </ul>
-    <hr />
-    <h2>Work Experiance</h2>
-    <ul>
-        <li>
-            <h3>IT Manager - Esam Mohammed Gharawi Co.</h3>
-            <p>October 2021 - Present</p>
-            <ul>
-                <li>
-                    Implemented Oracle Fusion ERP, SCM, OM, Procurement, and Oracle Cloud WMS systems, enhancing operational efficiency.
-                </li>
-                <li>
-                    Led a team of IT professionals, providing support across multiple locations.
-                </li>
-                <li>
-                    Streamlined operations, resulting in a 25% increase in overall efficiency.
-                </li>
-            </ul>
-        </li>
-        <li>
-            <h3>IT Manager - AlMalki Group </h3>
-            <p>January 2012 - September 2021</p>
-            <ul>
-                <li>
-                    Successfully implemented SAP ECC 6, leading to a 30% increase in process efficiency.
-                </li>
-                <li>
-                    Developed and deployed a comprehensive MS Access system to manage warehouse operations, improving KPI reporting by 25%.
-                </li>
-                <li>
-                    Integrated SAP SuccessFactors with SAP Payroll, enhancing HR process efficiency.
-                </li>
-            </ul>
+    <div class="container">
+        <header class="hero">
+            <div class="hero__text">
+                <h1 class="title">Munir Farajallah</h1>
+                <p class="subtitle">IT Manager • IT Leadership • ERP Delivery (Oracle Fusion, SAP)</p>
+                <ul class="meta" aria-label="Contact and location">
+                    <li>Jeddah, Saudi Arabia</li>
+                    <li><a href="./Contacts.html">Contact</a></li>
+                    <li><button class="linklike" type="button" onclick="window.print()">Print / Save as PDF</button></li>
+                </ul>
+            </div>
+            <div class="hero__photo">
+                <img class="avatar" src="./assets/images/Munir.png" alt="Portrait of Munir Farajallah" width="180" height="180" />
+            </div>
+        </header>
 
-        </li>
-        <li>
-            <h3>IT Architecture Manager - AlMalki Group</h3>
-            <p>January 2000 - December 2011</p>
-            <ul>
-                <li>
-                    Spearheaded IT architecture projects, improving system reliability and performance.
-                </li>
-                <li>
-                    Coordinated with cross-functional teams to deliver scalable IT solutions, resulting in a 20% reduction in system downtime.
-                </li>
-            </ul>
-        </li>
-        <li>
-            <h3>IT Systems Analyst & Programmer Engineer - National Marketing Co.</h3>
-            <p>December 1994 - December 1999</p>
-            <ul>
-                <li>
-                    Designed and implemented system solutions, leading to a 15% improvement in operational workflows.
-                </li>
-                <li>
-                    Provided technical support and training to end-users, resulting in a 10% increase in user satisfaction.
-                </li>
-            </ul>
-        </li>
-        <li>
-            <h3>Programmer and Hardware Technician - Al-Bayan for Computers </h3>
-            <p>February 1994 - December 1994</p>
-            <ul>
-                <li>
-                    Managed hardware installations and troubleshooting, ensuring 99% uptime.
-                </li>
-                <li>
-                    Developed software applications to support business operations, leading to a 40% reduction in manual processing time.
-                </li>
-            </ul>
-        </li>
-    </ul>
-    <hr>
-    <h2>Skills</h2>
-    <p>
-        <ul>
-            <li>
-                ERP Systems:⭐️⭐️⭐️⭐️⭐️
-            </li>
-            <li>
-                SAP NW:⭐️⭐️⭐️⭐️⭐️
-            </li>
-            <li>
-                Oracle PL/SQL:⭐️⭐️⭐️⭐️⭐️
-            </li>
-            <li>
-                Leadership:⭐️⭐️⭐️⭐️⭐️
-            </li>
-            <li>
-                Project Management:⭐️⭐️⭐️⭐️⭐️
-            </li>
-            <li>
-                Communication:⭐️⭐️⭐️⭐️⭐️
-            </li>
-        </ul>
-    </p>
-    <hr>
-    <h2>Other</h2>
-    <ul>
-        <li>
-            <a href="./Contacts.html">My Contact</a>
-        </li>
-    </ul>
+        <main class="content" id="top">
+            <section class="section" aria-labelledby="summary">
+                <h2 id="summary">Summary</h2>
+                <p>
+                    Seasoned IT professional with 30+ years of experience in IT management. Proven expertise in strategic leadership,
+                    program/project delivery, and implementing enterprise solutions. Adept at driving business efficiency, managing large-scale
+                    rollouts, and supporting multi-site operations. Fluent in English and Arabic.
+                </p>
+            </section>
+
+            <section class="section" aria-labelledby="experience">
+                <h2 id="experience">Experience</h2>
+
+                <article class="role">
+                    <div class="role__header">
+                        <h3>IT Manager — Esam Mohammed Gharawi Co.</h3>
+                        <p class="role__dates">Oct 2021 – Present</p>
+                    </div>
+                    <ul>
+                        <li>Implemented Oracle Fusion (ERP, SCM, OM, Procurement) and Oracle Cloud WMS to enhance operational efficiency.</li>
+                        <li>Led an IT team supporting multiple locations, improving service consistency and response times.</li>
+                        <li>Streamlined operations, delivering an estimated 25% increase in overall efficiency.</li>
+                    </ul>
+                </article>
+
+                <article class="role">
+                    <div class="role__header">
+                        <h3>IT Manager — AlMalki Group</h3>
+                        <p class="role__dates">Jan 2012 – Sep 2021</p>
+                    </div>
+                    <ul>
+                        <li>Implemented SAP ECC 6, contributing to an estimated 30% increase in process efficiency.</li>
+                        <li>Built an MS Access warehouse operations system, improving KPI reporting by ~25%.</li>
+                        <li>Integrated SAP SuccessFactors with SAP Payroll to enhance HR process efficiency.</li>
+                    </ul>
+                </article>
+
+                <article class="role">
+                    <div class="role__header">
+                        <h3>IT Architecture Manager — AlMalki Group</h3>
+                        <p class="role__dates">Jan 2000 – Dec 2011</p>
+                    </div>
+                    <ul>
+                        <li>Led architecture initiatives to improve reliability, performance, and maintainability.</li>
+                        <li>Partnered with cross-functional teams to deliver scalable solutions, reducing downtime by ~20%.</li>
+                    </ul>
+                </article>
+
+                <article class="role">
+                    <div class="role__header">
+                        <h3>IT Systems Analyst &amp; Programmer Engineer — National Marketing Co.</h3>
+                        <p class="role__dates">Dec 1994 – Dec 1999</p>
+                    </div>
+                    <ul>
+                        <li>Designed and implemented business systems, improving operational workflows by ~15%.</li>
+                        <li>Provided end-user support and training, improving user satisfaction by ~10%.</li>
+                    </ul>
+                </article>
+
+                <article class="role">
+                    <div class="role__header">
+                        <h3>Programmer &amp; Hardware Technician — Al-Bayan for Computers</h3>
+                        <p class="role__dates">Feb 1994 – Dec 1994</p>
+                    </div>
+                    <ul>
+                        <li>Handled hardware installations and troubleshooting, maintaining 99% uptime.</li>
+                        <li>Delivered software solutions that reduced manual processing time by ~40%.</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="section grid" aria-labelledby="education-skills">
+                <div>
+                    <h2 id="education-skills">Education</h2>
+                    <p class="edu">
+                        <strong>Bachelor of Computer Science</strong><br />
+                        King AbdulAziz University — Jeddah, Saudi Arabia<br />
+                        <span class="muted">1989 – 1993</span>
+                    </p>
+                </div>
+                <div>
+                    <h2>Skills</h2>
+                    <ul class="chips" aria-label="Skills">
+                        <li>ERP Systems</li>
+                        <li>SAP NetWeaver</li>
+                        <li>Oracle PL/SQL</li>
+                        <li>Leadership</li>
+                        <li>Project Management</li>
+                        <li>Communication</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section" aria-labelledby="languages">
+                <h2 id="languages">Languages</h2>
+                <ul class="inline-list">
+                    <li>English</li>
+                    <li>Arabic</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <small>© Munir Farajallah. All rights reserved.</small>
+        </footer>
+    </div>
 </body>
-<footer>
-© Munir Farajallah. All rights reserved.
-</footer>
 </html>
